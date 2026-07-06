@@ -1,0 +1,132 @@
+img{
+  width: 60px;
+  margin-left: auto; margin-right: auto;
+  margin-top: 50px;
+  
+ 
+  display:block
+  
+}
+
+ hr{
+    width: 800px;
+    margin-top: 50px;
+  
+  }
+  h1{
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: normal;
+margin-left: 200px;
+margin-top: 100px;
+
+    
+  } 
+.input-group {
+  position: relative;
+  margin-top: 20px;
+  width: 50%;
+  margin-left: 200px;
+  
+}
+
+.input-group input {
+  width: 100%;
+  height: 48px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+  box-sizing: border-box;
+  
+}
+
+.input-group label {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  color: #999;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #1877f2;
+  background-color: #fff;
+  padding: 0 4px;
+}
+
+
+
+.input-group {
+  position: relative;
+  margin-top: 20px;
+  width: 50%;
+  margin-left: 200px;
+}
+
+.input-group input {
+  width: 100%;
+  height: 70x;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 40px;
+  font-size: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input-group label {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  color: #999;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #1877f2;
+  background-color: #fff;
+  padding: 0 4px;
+}
+
+.login-btn {
+  width: 440px;
+  height: 48px;
+  background-color: #1877f2;
+  color: #ffffff;
+  border: none;
+  border-radius: 600px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.2s ease;
+  max-width: 500px;
+
+margin-left: 190px;
+}
+
+.login-btn:hover {
+  background-color: #166fe5;
+}
+
+h6{
+  text-align: center;
+  margin-top: 150px;
+  margin-right: 550px;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+}
